@@ -1,0 +1,15 @@
+{
+  "id": "oeis-a102086-row-polynomial",
+  "revision": 2,
+  "problem_ids": ["oeis-a102086-row-polynomial"],
+  "topic": "Kurkov's row-polynomial formula for the matrix-square triangle A102086",
+  "title": "Kurkov's row identity from Bacher and Reutenauer's recurrences and weighted Dyck paths",
+  "creators": [
+    {"name": "Haobo Ma", "affiliation": "ChronoAI Pte Ltd, Singapore"},
+    {"name": "Wenlin Zhang", "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore"}
+  ],
+  "abstract": "Kurkov's conjecture that the nth row polynomial of Hanna's triangle equals P(n+1,n) for every n ≥ 0 (OEIS A102086, revision 19, FORMULA, 3 July 2026) follows by signed evaluation and a reversal of the lattice recurrence in Bacher and Reutenauer (2013, §11). We give a weighted Dyck path proof for arbitrary diagonal weights over a commutative ring. A cut at the last return to zero gives the matrix-square recurrence. A cut at the first step below zero gives the column generating function. The path weights also explain Kurkov's in-place column algorithm.",
+  "summary": "The Lean declarations give the integer row-polynomial identity, uniqueness of the integer tables and the polynomial shift. Written proofs cover the Bacher–Reutenauer specialization, arbitrary diagonal weights over a commutative ring, the weighted Dyck path representation, the column generating functions and in-place recurrence, and the A102316 specialization. Exact integer checks cover finite prefixes.",
+  "license": "cc-by-4.0",
+  "evidence_url": "https://github.com/the-omega-institute/trureturing/blob/0395ab13b1ade40d8fa0391cede20a842f3ad912/D5/S1/Recurrence/Algebraic/KurkovA102086RowPolynomial.lean"
+}

@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use this work, cite it."
+title: "Kurkov's row identity from Bacher and Reutenauer's recurrences and weighted Dyck paths"
+authors:
+  - name: "Haobo Ma"
+  - name: "Wenlin Zhang"
+date-released: "2026-12-17"
+version: "2"
+url: "https://mathesis-omega-research.apps.chrono-ai.fun/papers/oeis-a102086-row-polynomial?version=2"
+doi: "10.5281/zenodo.25314810"
+license: "CC-BY-4.0"

@@ -1,0 +1,189 @@
+{
+  "nodes": [
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s1",
+      "contributor": null,
+      "identity": "collected:oeis-a102086-row-polynomial:2:s1",
+      "kind": "paper",
+      "label": "Theorem",
+      "lean_source": {
+        "revision": "0395ab13b1ade40d8fa0391cede20a842f3ad912",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/0395ab13b1ade40d8fa0391cede20a842f3ad912/D5/S1/Recurrence/Algebraic/KurkovA102086RowPolynomial.lean"
+      },
+      "lineage": "collected:oeis-a102086-row-polynomial:s1",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "oeis-a102086-row-polynomial",
+      "scope": "in_scope",
+      "statement": "The two tables exist and are unique. For $0\\leq k\\leq n$,\n\\begin{equation}\n T(n,k)=[x^k]P(n+1,n)=w_kD_k(n-k).\n\\end{equation}",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Kurkov's row identity from Bacher and Reutenauer's recurrences and weighted Dyck paths",
+      "toolchain": null,
+      "version": 2,
+      "work": "oeis-a102086-row-polynomial"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s2",
+      "contributor": null,
+      "identity": "collected:oeis-a102086-row-polynomial:2:s2",
+      "kind": "paper",
+      "label": "Corollary",
+      "lean_source": {
+        "revision": "0395ab13b1ade40d8fa0391cede20a842f3ad912",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/0395ab13b1ade40d8fa0391cede20a842f3ad912/D5/S1/Recurrence/Algebraic/KurkovA102086RowPolynomial.lean"
+      },
+      "lineage": "collected:oeis-a102086-row-polynomial:s2",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "oeis-a102086-row-polynomial",
+      "scope": "in_scope",
+      "statement": "For every $k\\geq0$, in the formal power series ring $A[[z]]$,\n\\begin{equation}\n \\sum_{r\\geq0} T(k+r,k)z^r\\prod_{d=0}^{r}(1-w_{k+d}z)=w_k.\n\\end{equation}",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Kurkov's row identity from Bacher and Reutenauer's recurrences and weighted Dyck paths",
+      "toolchain": null,
+      "version": 2,
+      "work": "oeis-a102086-row-polynomial"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s3",
+      "contributor": null,
+      "identity": "collected:oeis-a102086-row-polynomial:2:s3",
+      "kind": "paper",
+      "label": "Corollary",
+      "lean_source": {
+        "revision": "0395ab13b1ade40d8fa0391cede20a842f3ad912",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/0395ab13b1ade40d8fa0391cede20a842f3ad912/D5/S1/Recurrence/Algebraic/KurkovA102086RowPolynomial.lean"
+      },
+      "lineage": "collected:oeis-a102086-row-polynomial:s3",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "oeis-a102086-row-polynomial",
+      "scope": "in_scope",
+      "statement": "To compute $T(k+r,k)$ for $0\\leq r\\leq M$, start with $v_0=w_k$ and\n$v_r=0$ for $1\\leq r\\leq M$. For $d=0,\\dots,M-1$, update\n$v_r\\gets v_r+w_{k+d}v_{r-1}$ for $r=d+1,\\dots,M$ in increasing\norder. At the end $v_r=T(k+r,k)$.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Kurkov's row identity from Bacher and Reutenauer's recurrences and weighted Dyck paths",
+      "toolchain": null,
+      "version": 2,
+      "work": "oeis-a102086-row-polynomial"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s4",
+      "contributor": null,
+      "identity": "collected:oeis-a102086-row-polynomial:2:s4",
+      "kind": "paper",
+      "label": "Corollary",
+      "lean_source": {
+        "revision": "0395ab13b1ade40d8fa0391cede20a842f3ad912",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/0395ab13b1ade40d8fa0391cede20a842f3ad912/D5/S1/Recurrence/Algebraic/KurkovA102086RowPolynomial.lean"
+      },
+      "lineage": "collected:oeis-a102086-row-polynomial:s4",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "oeis-a102086-row-polynomial",
+      "scope": "in_scope",
+      "statement": "Set $w_i=i+1$ and let $Q(n,k)$ be Hanna's triangle A102316\n\\cite[NAME]{diagonal}.\nFor $0\\leq k\\leq n$, $Q(n,k)=P(n+1,k)|_{x=0}$. In particular,\nits diagonal $Q(n,n)$ equals the first column $T(n,0)$ of A102086.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Kurkov's row identity from Bacher and Reutenauer's recurrences and weighted Dyck paths",
+      "toolchain": null,
+      "version": 2,
+      "work": "oeis-a102086-row-polynomial"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s5",
+      "contributor": null,
+      "identity": "collected:oeis-a102086-row-polynomial:2:s5",
+      "kind": "paper",
+      "label": "Proposition",
+      "lean_source": {
+        "revision": "0395ab13b1ade40d8fa0391cede20a842f3ad912",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/0395ab13b1ade40d8fa0391cede20a842f3ad912/D5/S1/Recurrence/Algebraic/KurkovA102086RowPolynomial.lean"
+      },
+      "lineage": "collected:oeis-a102086-row-polynomial:s5",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "oeis-a102086-row-polynomial",
+      "scope": "in_scope",
+      "statement": "For the integer tables with $w_i=i+1$ and $0\\leq k\\leq N$,\n\\[\n T(N,k)=(-1)^{N-k+1}B_{N-k}(-N-1)=[x^k]P(N+1,N).\n\\]",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Kurkov's row identity from Bacher and Reutenauer's recurrences and weighted Dyck paths",
+      "toolchain": null,
+      "version": 2,
+      "work": "oeis-a102086-row-polynomial"
+    }
+  ]
+}
